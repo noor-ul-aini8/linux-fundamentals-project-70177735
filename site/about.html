@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | Noor ul Ain</title>
+  <meta name="description" content="About Noor ul Ain - BSRAI student at The University of Lahore - education, skills and interests." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/svg+xml" href="images/profile.svg" />
+</head>
+<body>
+  <div class="bg-layer" aria-hidden="true"></div>
+  <div class="bg-grid"  aria-hidden="true"></div>
+
+  <nav class="nav" aria-label="Primary">
+    <div class="nav-inner">
+      <a href="index.html" class="brand" aria-label="Home - Noor ul Ain">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="7" width="16" height="12" rx="3"/>
+            <path d="M12 7V3"/><circle cx="12" cy="3" r="1"/>
+            <circle cx="9" cy="13" r="1.3"/><circle cx="15" cy="13" r="1.3"/>
+            <path d="M9 17h6"/>
+          </svg>
+        </span>
+        <span>Noor ul Ain<small>Roll 70177735</small></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links"
+        onclick="var l=document.getElementById('nav-links');l.classList.toggle('open');this.setAttribute('aria-expanded',l.classList.contains('open'));">Menu</button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html"    class="active">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- Intro -->
+    <section class="section" style="margin-top: 16px;">
+      <div class="section-head">
+        <span class="section-eyebrow">About me</span>
+      </div>
+      <div class="about-intro">
+        <div class="reveal d1">
+          <h1 style="font-size:clamp(28px,4vw,42px); line-height:1.15; letter-spacing:-0.015em; margin-bottom:12px;">
+            Student of <span style="background:linear-gradient(90deg,var(--cyan),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent;">Robotics &amp; AI</span>,
+            curious engineer in the making.
+          </h1>
+          <p style="color:var(--text-dim); font-size:16px; max-width:58ch;">
+            I am a student of Robotics and Artificial Intelligence at The University of Lahore.
+            I enjoy taking ideas from both the hardware and the software side and bringing
+            them together into small, working systems.
+          </p>
+
+          <div class="chip-row" style="margin-top:18px;">
+            <span class="badge">Hands-on learner</span>
+            <span class="badge violet">Problem solver</span>
+            <span class="badge emerald">Team-friendly</span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal d2" aria-hidden="true" style="max-width: 300px; justify-self:center;">
+          <div class="hero-glow"></div>
+          <div class="ring"></div>
+          <div class="hero-frame">
+            <img src="images/profile.svg" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic Timeline -->
+    <section class="section">
+      <div class="section-head">
+        <span class="section-eyebrow">Education</span>
+        <h2>Academic Timeline</h2>
+      </div>
+      <div class="timeline">
+        <article class="tl-item reveal d1">
+          <div class="tl-when">Current &middot; 4th Semester</div>
+          <h3>BS Robotics and Artificial Intelligence</h3>
+          <p>The University of Lahore &middot; Faculty of Information Technology.
+             Studying programming, Linux fundamentals, embedded sensors and
+             the theoretical basis of AI and robotics.</p>
+          <div class="chip-row" style="margin-top:10px;">
+            <span class="badge">Linux Fundamentals</span>
+            <span class="badge violet">Programming</span>
+            <span class="badge emerald">Robotics</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Core Interests -->
+    <section class="section">
+      <div class="section-head">
+        <span class="section-eyebrow">Core interests</span>
+        <h2>Fields I'm drawn to</h2>
+      </div>
+      <div class="grid">
+
+        <article class="card reveal d1">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="3"/>
+              <path d="M12 2v3"/><path d="M12 19v3"/>
+              <path d="M2 12h3"/><path d="M19 12h3"/>
+              <path d="M5 5l2 2"/><path d="M17 17l2 2"/>
+              <path d="M5 19l2-2"/><path d="M17 7l2-2"/>
+            </svg>
+          </div>
+          <h3>Artificial Intelligence</h3>
+          <p>Curious about how machines can learn from data and make useful decisions.</p>
+        </article>
+
+        <article class="card reveal d2">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="5" y="7" width="14" height="12" rx="3"/>
+              <path d="M12 7V3"/><circle cx="12" cy="3" r="1"/>
+              <circle cx="9" cy="13" r="1.3"/><circle cx="15" cy="13" r="1.3"/>
+              <path d="M8 19v2"/><path d="M16 19v2"/>
+            </svg>
+          </div>
+          <h3>Robotics</h3>
+          <p>Fascinated by sensors, actuators and the control logic that gives machines a sense of their surroundings.</p>
+        </article>
+
+        <article class="card reveal d3">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M8 6l-5 6 5 6"/><path d="M16 6l5 6-5 6"/><path d="M14 4l-4 16"/>
+            </svg>
+          </div>
+          <h3>Programming</h3>
+          <p>Writing small programs in C++ and Python to turn ideas into something I can actually run.</p>
+        </article>
+
+        <article class="card reveal d1">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18"/><path d="M8 18v2"/><path d="M16 18v2"/>
+            </svg>
+          </div>
+          <h3>Web Development</h3>
+          <p>Building clean, structured websites with HTML and CSS - like this portfolio itself.</p>
+        </article>
+
+        <article class="card reveal d2">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3v2"/><path d="M12 19v2"/><path d="M4 12H2"/><path d="M22 12h-2"/>
+              <circle cx="12" cy="12" r="5"/><path d="M12 7v5l3 2"/>
+            </svg>
+          </div>
+          <h3>Learning New Tech</h3>
+          <p>I like picking up unfamiliar tools - Linux, Docker, Git - and figuring out how they really work.</p>
+        </article>
+
+        <article class="card reveal d3">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9"/><path d="M9.5 10a2.5 2.5 0 1 1 4 2c-1 .6-1.5 1.2-1.5 2"/><path d="M12 17v.01"/>
+            </svg>
+          </div>
+          <h3>Problem Solving</h3>
+          <p>Breaking a big problem into small pieces until each one becomes solvable on its own.</p>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    &copy; <strong>Noor ul Ain</strong> &middot; Roll 70177735 &middot; BSRAI, The University of Lahore
+  </footer>
+</body>
+</html>
