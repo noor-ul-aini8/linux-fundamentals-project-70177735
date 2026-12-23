@@ -1,0 +1,8 @@
+*.pem
+.env
+*.log
+logs/
+backups/
+*.pem
+.env
+*.log
