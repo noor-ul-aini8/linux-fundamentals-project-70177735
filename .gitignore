@@ -3,9 +3,3 @@
 *.log
 logs/
 backups/
-*.pem
-.env
-*.log
-*.pem
-.env
-*.log
